@@ -1,12 +1,26 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/migration-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-29
+
+### Changed
+
+- The development requirements ask for the latest minor of each dependency (`doctrine/dbal` 4.6,
+  `doctrine/doctrine-bundle` 3.4).
+
+### Fixed
+
+- Requires `phil/migration` 0.1.2-alpha: a channel in `fr_CA` tells the notes and the news written in `fr` alone, and is
+  no longer silent. Beside a channel in `fr` on the same transport, it tells them a second time: keep one of the two.
+
 ## 0.1.2-alpha - 2026-11-18
 
-The next version is 0.1.2-alpha: a note that several migrations of a run bring is announced once on each channel.
+A note that several migrations of a run bring is announced once on each channel.
 See [A migration that announces](doc/migrations.md#a-migration-that-announces).
 
 ### Fixed
