@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ca0819eaa1a93eb81da267eefce872ba5ba0d0831cb67777261455083e1f574b -->
+<!-- phil-dev source-sha256=ad1b0e4800899733a757bded7eebcaa6b7bb623bf026fbf534dce83ed40ebef0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,24 @@
 Tous les changements notables de `phil/migration-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2027-01-01
+
+### Ajouté
+
+- Les annonces d'une exécution échouée attendent dans la base de données migrée. Une application les garde ailleurs avec
+  son propre `Phil\Migration\Contract\PendingAnnouncements`.
+- La documentation dit pourquoi une migration qui crée, change ou supprime une table sur MySQL déclare qu'elle n'est pas
+  transactionnelle ([Changer une table sur MySQL](doc/fr/migrations.md#changer-une-table-sur-mysql)).
+
+### Modifié
+
+- Exige `phil/migration` 0.2 et `doctrine/dbal` 4.6.
+
+### Corrigé
+
+- Un `doctrine:migrations:migrate` qui échoue n'annonce plus rien : celui qui réussit annonce les migrations des deux, une
+  seule fois.
 
 ## 0.1.4-alpha - 2026-12-31
 
